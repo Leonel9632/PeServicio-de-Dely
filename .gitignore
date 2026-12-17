@@ -1,0 +1,4 @@
+build/
+.qcreator/
+*.user
+*.db
